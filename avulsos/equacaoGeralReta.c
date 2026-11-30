@@ -1,6 +1,7 @@
 /*
-* Código para gerar a equacao da reta a partir de dois pontos dados
-* Compile assim: $ gcc -Wall equacaoGeralReta.c -o equacaoGeralReta x1 y1 x2 y2 
+* Implementation: given x1, x2, y1 and y2, it's generate the general equation general form of the equation of a line
+* Compile: $ gcc -Wall equacaoGeralReta.c -o equacaoGeralReta.x
+* Run: $ ./equacaoGeralReta.x <x1> <x2> <y1> <y2>
 */
 
 #include <stdio.h>

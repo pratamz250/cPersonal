@@ -1,3 +1,9 @@
+/*
+ * Practice: the difference between break and continue 
+ * Compile: $ gcc -Wall continue_break.c -o continue_break.x
+ * Run: $ ./continue_break.x
+ * */
+
 #include <stdio.h>
 
 int main(){

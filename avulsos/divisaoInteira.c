@@ -1,3 +1,9 @@
+/*
+ * Practice: the C subtlety between integer and floating division 
+ * Compile: $ gcc -Wall divisaoInteira.c -o divisaoInteira.x
+ * Run: $ ./divisaoInteira.x
+ * */
+
 #include <stdio.h>
 
 int main(){

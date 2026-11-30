@@ -1,3 +1,9 @@
+/*
+ * API study: define
+ * Compile $ gcc -Wall relembrandoDefine.c -o relembrancoDefine.x
+ * Run: $ ./relembrandoDefine.x
+ * */
+
 #include <stdio.h>
 
 #define TAM 3

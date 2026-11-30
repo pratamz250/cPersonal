@@ -1,3 +1,9 @@
+/* 
+ * Practice: denying a integer
+ * Compile: $ gcc -Wall flag.c -o flag.x
+ * Run: $ ./flag.x
+ * */
+
 #include <stdio.h>
 
 int main(){

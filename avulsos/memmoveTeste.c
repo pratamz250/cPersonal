@@ -1,3 +1,9 @@
+/*
+ * Implementation: testing memmove() C function
+ * Compile: $ gcc -Wall memmoveTeste.c -o memmoveTeste.x
+ * Run: $ ./memmoveTeste.x
+ * */
+
 #include <stdio.h>
 #include <string.h>
 

@@ -1,4 +1,9 @@
-// C program to handle large numbers
+/*
+ * Implementation: adding large numbers. Shows the number of characters and the sum
+ * Compile: $ gcc -Wall largeNumbers.c -o largeNumbers.x
+ * Run: $ ./largeNumbers.x
+ * */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -41,10 +46,10 @@ void addLargeNumbers(char* num1, char* num2)
 
 int main()
 {
-	//char num1[1000] = "979879879879879879879879879879879879798798798321i2759872405982475264572495827409877";
-	char num1[1000] = "500";
-	//char num2[1000] = "1444444497987987135798451453464654";
-	char num2[1000] = "2";
+	char num1[1000] = "9798798798798798798798798798798798797987987983212759872405982475264572495827409877";
+	//char num1[1000] = "500";
+	char num2[1000] = "1444444497987987135798451453464654";
+	//char num2[1000] = "2";
 
 	printf("%ld\n", strlen(num1));
 	printf("%ld\n", strlen(num2));

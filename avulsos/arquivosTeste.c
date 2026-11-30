@@ -1,3 +1,7 @@
+/*
+ * Practice: creates a file then write and read it's content
+ * */
+
 #include <stdio.h>
 #include <stdlib.h>
 
