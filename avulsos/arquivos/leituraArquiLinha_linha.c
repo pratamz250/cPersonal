@@ -1,3 +1,9 @@
+/*
+ * API study: file manegement
+ * Compile: $ gcc -Wall leituraArqLinha_linha.c
+ * Run: $ ./leituraArqLinha_linha.x
+ * */
+
 #include <stdio.h>
 
 int main() { //Isso é apenas um exemplo.

@@ -1,3 +1,9 @@
+/*
+ * API study: pointers visualization
+ * Compile: $ gcc -Wall loopAddress.c -o loopAddress.x
+ * Run: $ ./loopAddress.x
+ * */
+
 #include <stdio.h>
 
 int main(){

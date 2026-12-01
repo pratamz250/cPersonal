@@ -1,3 +1,9 @@
+/*
+ * API study: pointers visualization
+ * Compile: $ gcc -Wall p2.c -o p2.x
+ * Run: $ ./p2.x
+ * */
+
 #include <stdio.h>
 
 int main(){

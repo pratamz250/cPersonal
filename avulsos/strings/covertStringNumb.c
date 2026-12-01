@@ -1,5 +1,7 @@
 /*
- * Em C, os índices numéricos de um vetor de caracteres podem ser tratados normalmente sem necessidade de conversão
+ * API study: string elements manipulation according to ASCII
+ * Compile: $ gcc -Wall covertString.c -o covertString.x
+ * Run: $ ./covertString.x
  * */
 
 #include <stdio.h>

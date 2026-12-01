@@ -1,3 +1,9 @@
+/*
+ * API study: pointers visualization
+ * Compile: $ gcc -Wall loopPointer.c -o loopPointer.x
+ * Run: $ loopPointer.x
+ * */
+
 #include <stdio.h>
 
 int main(){

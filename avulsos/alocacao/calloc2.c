@@ -1,3 +1,8 @@
+/*
+ * API study: dinamic allocation in C
+ * Compile: $ gcc -Wall calloc2.c -o calloc2.x
+ * Run: $ ./calloc2.x
+ * */
 #include <stdio.h>
 #include <stdlib.h>
 

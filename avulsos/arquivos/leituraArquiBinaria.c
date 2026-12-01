@@ -1,3 +1,9 @@
+/*
+ * API study: files manegements
+ * Compile: $ gcc -Wall leituraArqBinaria.c -o leituraArqBinaria.x
+ * Run: & ./leituraArquiBinaria.x
+ * */
+
 #include <stdio.h>
 
 int main() { //Exemplo de leitura binária

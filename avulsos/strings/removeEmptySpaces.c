@@ -1,3 +1,9 @@
+/*
+ * API study: removing empty spaces
+ * Compile: $ gcc -Wall removeEmptySpaces.c -o removeEmptySpaces.x
+ * Run: $ ./removeEmptySpaces.x
+ * */
+
 #include <stdio.h>
 #include <string.h> // For strlen (optional, but good for understanding)
 #include <ctype.h>  // For isspace()

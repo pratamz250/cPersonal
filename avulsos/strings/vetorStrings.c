@@ -1,3 +1,9 @@
+/*
+ * API study: creates a vector of string with pointers
+ * Compile: $ gcc -Wall vetorStrings.c -o vetorStrings.x
+ * Run: $ ./vetorStrings.x
+ * */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -18,7 +24,6 @@ int main(){
 		printf("%s ", ans[i]);
 		free(ans[i]);
 	}
-
 
 	printf("\n");
 	return 0;

@@ -1,3 +1,9 @@
+/*
+ * API study: length
+ * Compiles: $ gcc -Wall strlen.c -o strlen.x
+ * Run: $ ./strlen.x
+ * */
+
 #include <stdio.h>
 #include <string.h>
 int main()

@@ -1,3 +1,9 @@
+/*
+ * API study: file manegement
+ * Compile: $ gcc -Wall leituraArqInt.c -o leituraArqInt.x
+ * Run: $ ./leituraArqInt.x
+ * */
+
 #include <stdio.h>
 
 int main() { //Dados de exemplo: 10 20 30 40 50

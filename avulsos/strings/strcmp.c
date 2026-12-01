@@ -1,3 +1,9 @@
+/*
+ * API study: comparing
+ * Compile: $ gcc -Wall strcmp.c -o strcmp.x
+ * Run: $ ./strcmp.x
+ * */
+
 #include <stdio.h>
 #include <string.h>
 

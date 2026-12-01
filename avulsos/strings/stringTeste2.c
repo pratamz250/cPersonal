@@ -1,8 +1,14 @@
+/*
+ * API study: testing the buffer over flow on strings
+ * Compile: $ gcc -Wall stringTeste2.c -o stringTeste2.x
+ * Run: $ ./stringTeste2.x
+ * */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
-#define TAM 100
+#define TAM 5
 
 int main(){
 	char s[TAM], c2[TAM];

@@ -1,3 +1,9 @@
+/*
+ * Implementation: inverting string (O(n))
+ * Compile: $ gcc -Wall stringInvertida.c -o stringInvertida.x
+ * Run: $ ./stringInvertida.x
+ * */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

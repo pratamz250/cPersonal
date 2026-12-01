@@ -1,3 +1,9 @@
+/*
+ * Implementation: obtening the string size (O(n))
+ * Compile: $ gcc -Wall tamString.c -o tamString.x
+ * Run: $ ./tamString.x
+ * */
+
 #include <stdio.h>
 #include <stdlib.h>
 

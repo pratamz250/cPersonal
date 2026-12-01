@@ -1,3 +1,9 @@
+/*
+ * API study: file manegement
+ * Compile: $ gcc -Wall testeArquivos1.c -o testeArquivos1.x
+ * Run: $ ./testeArquivos1.x
+ * */
+
 #include <stdio.h>
 #include <stdlib.h>
 

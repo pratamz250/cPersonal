@@ -1,3 +1,8 @@
+/*
+ * API study: dinamic allocation in C
+ * Compile: $ gcc -Wall malloc.c -o malloc.x
+ * Run: $ ./malloc.x
+ * */
 #include <stdio.h>
 #include <stdlib.h>
 

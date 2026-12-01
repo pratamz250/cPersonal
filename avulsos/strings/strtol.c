@@ -1,3 +1,11 @@
+/*
+ * Implementation and external libraries: converting string, with numbers, to it's decimal representation with libgmp
+ * Install libgmp: $ sudo apt update
+ * 			    $ sudo apt install libgmp-dev
+ * Compile: $ gcc -Wall strtol.c -o strtol.x -lgmp
+ * Run: $ ./strtol.x
+ * */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <gmp.h>
