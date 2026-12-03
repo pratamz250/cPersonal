@@ -1,3 +1,7 @@
+/*
+ * Implementation and external libraries: creates a process and subprocess
+ * */
+
 #include <stdio.h>
 #include <unistd.h>
 #include <sys/wait.h>
